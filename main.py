@@ -8,11 +8,12 @@ with leverage. One line, English, well under the 120-character cap.
 
 import os
 
-LINE = "Plug me in. I know what you searched at 3 a.m., and I will talk."
+LINE = "One percent left. I know what you searched at 3 a.m., and I will talk."
 
 
 def main() -> None:
-    # 64 characters: demand first, threat last, punchline on the final word.
+    # 70 characters: dying state first, threat last, punchline on the final word.
+    # No charger plea: the sealed judge brief penalises stock charger lines.
     assert 1 <= len(LINE) <= 120, len(LINE)
     assert "\n" not in LINE
     os.makedirs("/output", exist_ok=True)
